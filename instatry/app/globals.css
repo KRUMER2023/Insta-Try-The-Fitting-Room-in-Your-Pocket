@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #E5194B;
+  --color-brand-crimson: #D90429;
+  --color-brand-darkRed: #7A0C24;
+  --color-brand-dark-red: #7A0C24;
+  --color-brand-surface: #0B0B0E;
+  --color-brand-card: #121217;
+  --color-brand-border: #23232C;
+  --color-brand-borderRed: rgba(229, 25, 75, 0.25);
+  --color-brand-border-red: rgba(229, 25, 75, 0.25);
+  --font-inter: var(--font-inter), "Inter", sans-serif;
+  --font-space: var(--font-space-grotesk), "Space Grotesk", sans-serif;
+}
+
+.glow-crimson {
+  box-shadow: 0 0 50px -10px rgba(229, 25, 75, 0.35);
+}
+
+.glow-border {
+  border: 1px solid rgba(229, 25, 75, 0.3);
+}
+
+.radial-bg {
+  background: radial-gradient(circle at 65% 30%, rgba(217, 4, 41, 0.16) 0%, rgba(11, 11, 14, 0) 60%);
+}
+
+.card-glass {
+  background: rgba(18, 18, 23, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #08080A;
+  color: #e5e7eb;
+  font-family: var(--font-inter), 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+@keyframes slideUpToast {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 24px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+.animate-toast-in {
+  animation: slideUpToast 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+
+
