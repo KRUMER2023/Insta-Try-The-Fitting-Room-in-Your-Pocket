@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { ConvexReactClient, useConvexAuth, useMutation, useQuery } from "convex/react";
 import { ConvexProviderWithClerk } from "convex/react-clerk";
-import { useAuth } from "@clerk/nextjs";
+import { ClerkProvider, useAuth } from "@clerk/nextjs";
 import { api } from "../../convex/_generated/api";
 
 const convexUrl = process.env.NEXT_PUBLIC_CONVEX_URL;
@@ -43,10 +43,12 @@ function AuthenticatedUserSync() {
 
 export function ConvexClientProvider({ children }) {
   return (
-    <ConvexProviderWithClerk client={convex} useAuth={useAuth}>
-      <AuthenticatedUserSync />
-      {children}
-    </ConvexProviderWithClerk>
+    <ClerkProvider>
+      <ConvexProviderWithClerk client={convex} useAuth={useAuth}>
+        <AuthenticatedUserSync />
+        {children}
+      </ConvexProviderWithClerk>
+    </ClerkProvider>
   );
 }
 

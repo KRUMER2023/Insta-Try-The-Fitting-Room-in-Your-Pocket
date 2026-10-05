@@ -1,2 +1,14 @@
 .agents/
 docs/
+
+# Firebase
+.firebase/
+firebase-debug.log*
+
+# AI Agent & IDE
+.claude/
+.gemini/
+.vscode/
+.idea/
+*.log
+
