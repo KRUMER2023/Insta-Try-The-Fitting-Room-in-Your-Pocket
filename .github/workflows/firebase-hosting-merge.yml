@@ -41,3 +41,5 @@ jobs:
           channelId: live
           projectId: instatry-app
           entryPoint: ./instatry
+        env:
+          FIREBASE_CLI_EXPERIMENTS: webframeworks
