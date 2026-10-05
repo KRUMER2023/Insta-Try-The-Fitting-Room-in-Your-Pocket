@@ -6,8 +6,8 @@ import { ConvexProviderWithClerk } from "convex/react-clerk";
 import { ClerkProvider, useAuth } from "@clerk/nextjs";
 import { api } from "../../convex/_generated/api";
 
-const convexUrl = process.env.NEXT_PUBLIC_CONVEX_URL;
-const convex = new ConvexReactClient(convexUrl || "");
+const convexUrl = process.env.NEXT_PUBLIC_CONVEX_URL || "https://good-crocodile-256.convex.cloud";
+const convex = new ConvexReactClient(convexUrl);
 
 function AuthenticatedUserSync() {
   const { isAuthenticated, isLoading } = useConvexAuth();
