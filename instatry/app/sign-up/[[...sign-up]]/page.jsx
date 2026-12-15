@@ -11,7 +11,7 @@ export default function SignUpPage() {
       <div className="absolute top-6 left-6">
         <TopLeftLogo />
       </div>
-      <SignUp fallbackRedirectUrl="/instatry/dashboard" />
+      <SignUp fallbackRedirectUrl="/instatry/assistant" />
     </div>
   );
 }

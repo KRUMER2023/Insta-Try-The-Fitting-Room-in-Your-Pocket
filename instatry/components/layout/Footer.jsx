@@ -9,7 +9,6 @@ export default function Footer() {
   };
 
   const productLinks = [
-    { label: "Dashboard", href: "/instatry/dashboard" },
     { label: "Virtual Try-On", href: "/instatry/try-on" },
     { label: "AI Fashion Assistant", href: "/instatry/assistant" },
     { label: "Collections", href: "/instatry/collections" },
@@ -57,7 +56,7 @@ export default function Footer() {
               </div>
               <div className="min-w-0">
                 <p className="text-[11px] text-gray-400 font-medium">Email Us</p>
-                <p className="text-xs font-semibold text-white truncate">contact@instatry.ai</p>
+                <p className="text-xs font-semibold text-white truncate">parmarkrunal1805@gmail.com</p>
               </div>
             </div>
 

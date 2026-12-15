@@ -24,12 +24,6 @@ export const ASSISTANT_SIDEBAR_NAV = [
     icon: "assistant",
   },
   {
-    id: "dashboard",
-    label: "Dashboard",
-    href: "/instatry/dashboard",
-    icon: "dashboard",
-  },
-  {
     id: "try-on",
     label: "Try-On",
     href: "/instatry/try-on",

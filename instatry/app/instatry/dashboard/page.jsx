@@ -1,5 +1,14 @@
-import Dashboard from "@/features/dashboard/Dashboard";
+"use client";
+
+import { useEffect } from "react";
+import { useRouter } from "next/navigation";
 
 export default function Page() {
-  return <Dashboard />;
+  const router = useRouter();
+
+  useEffect(() => {
+    router.replace("/instatry/assistant");
+  }, [router]);
+
+  return null;
 }

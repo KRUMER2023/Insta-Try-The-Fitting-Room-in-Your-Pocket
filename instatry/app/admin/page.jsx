@@ -46,10 +46,10 @@ export default function AdminPage() {
             <span className="text-rose-400 font-semibold">{currentUser?.role || "user"}</span>.
           </p>
           <Link
-            href="/instatry/dashboard"
+            href="/instatry/assistant"
             className="inline-block w-full py-3 px-6 rounded-xl text-xs font-bold uppercase tracking-wider text-white bg-white/10 hover:bg-white/15 border border-white/10 transition-colors"
           >
-            Return to App Dashboard
+            Return to AI Assistant
           </Link>
         </div>
       </div>
@@ -88,7 +88,7 @@ export default function AdminPage() {
               }}
             />
             <Link
-              href="/instatry/dashboard"
+              href="/instatry/assistant"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold uppercase text-gray-300 hover:text-white bg-[#12141C] border border-[#232733] hover:border-brand-red/50 transition-colors"
             >
               <span>← Back to App</span>

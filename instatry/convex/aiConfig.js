@@ -27,7 +27,7 @@ export const AI_CONFIG = {
     analyzer: {
       id: "analyzer",
       name: "AI Outfit Analyzer",
-      model: "gemini-3.1-flash-lite",
+      model: "gemini-3.5-flash-lite",
       apiKeyEnv: "GEMINI_CHAT_API_KEY",
       fallbackApiKeyEnv: "NEXT_PUBLIC_GEMINI_CHAT_API_KEY",
       generationConfig: {
@@ -443,7 +443,7 @@ Never return natural-language commentary outside the JSON object.`,
     recommendations: {
       id: "recommendations",
       name: "AI Fashion Recommendations",
-      model: "gemini-3.1-flash-lite",
+      model: "gemini-3.5-flash-lite",
       apiKeyEnv: "GEMINI_CHAT_API_KEY",
       fallbackApiKeyEnv: "NEXT_PUBLIC_GEMINI_CHAT_API_KEY",
       generationConfig: {
@@ -455,7 +455,7 @@ Never return natural-language commentary outside the JSON object.`,
     assistant: {
       id: "assistant",
       name: "AI Fashion Assistant",
-      model: "gemini-3.1-flash-lite",
+      model: "gemini-3.5-flash-lite",
       apiKeyEnv: "GEMINI_CHAT_API_KEY",
       fallbackApiKeyEnv: "NEXT_PUBLIC_GEMINI_CHAT_API_KEY",
       generationConfig: {

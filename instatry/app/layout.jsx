@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono, Inter, Space_Grotesk } from "next/font/google";
 import { ConvexClientProvider } from "@/components/providers/ConvexClientProvider";
 import { AuthNotification } from "@/components/ui/Notification";
+import SiteBanner from "@/components/layout/SiteBanner";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -38,6 +39,7 @@ export default function RootLayout({ children }) {
     >
       <body className="min-h-full flex flex-col bg-[#08080A] text-gray-200 selection:bg-brand-red selection:text-white font-sans">
         <ConvexClientProvider>
+          <SiteBanner />
           {children}
           <AuthNotification />
         </ConvexClientProvider>

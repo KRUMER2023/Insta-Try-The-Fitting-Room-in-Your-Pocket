@@ -183,7 +183,7 @@ export default function FashionAssistant() {
 
   return (
     <AppShell showBottomNav={false} fullWidth={true}>
-      <div className="flex flex-1 w-full h-full min-h-0 overflow-hidden relative">
+      <div className="flex flex-1 w-full min-h-0 overflow-hidden relative">
         {/* 1. Left Navigation Sidebar: Fixed on the left, full height */}
         <AssistantSidebar
           isCollapsed={isSidebarCollapsed}
@@ -191,7 +191,7 @@ export default function FashionAssistant() {
         />
 
         {/* 2. Main Right Workspace: Fixed area between sidebar and viewport edges */}
-        <div className="flex-1 h-full min-h-0 relative overflow-hidden min-w-0">
+        <div className="flex-1 min-h-0 relative overflow-hidden min-w-0 flex flex-col">
           {/* Error Banner */}
           {errorMessage && (
             <div className="absolute top-3 left-6 right-6 max-w-3xl mx-auto z-40">
@@ -223,8 +223,8 @@ export default function FashionAssistant() {
             </div>
           )}
 
-          {/* 3. FIXED CHAT CARD (Matches Reference "4 Chat screen.png") - Exactly locked in space via absolute inset */}
-          <div className="absolute inset-3 sm:inset-4 md:inset-5 rounded-3xl bg-[#180a11]/60 border border-[#ff2a4b]/20 shadow-[0_8px_32px_rgba(0,0,0,0.6),inset_0_0_24px_rgba(255,42,75,0.05)] backdrop-blur-xl overflow-hidden flex flex-col">
+          {/* 3. FIXED CHAT CARD (Matches Reference "4 Chat screen.png") */}
+          <div className="relative flex-1 min-h-0 m-3 sm:m-4 md:m-5 rounded-3xl bg-[#180a11]/60 border border-[#ff2a4b]/20 shadow-[0_8px_32px_rgba(0,0,0,0.6),inset_0_0_24px_rgba(255,42,75,0.05)] backdrop-blur-xl overflow-hidden flex flex-col">
             
             {/* Scrollable Message Feed: strictly constrained to 100% of the fixed card */}
             <div

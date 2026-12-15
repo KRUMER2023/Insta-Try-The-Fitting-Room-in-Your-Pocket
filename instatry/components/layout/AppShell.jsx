@@ -12,9 +12,10 @@ export default function AppShell({
 }) {
   return (
     <div
+      data-app-shell={fullWidth && !showBottomNav ? "full" : "scroll"}
       className={`${
         fullWidth && !showBottomNav
-          ? "fixed inset-0 w-full h-[100dvh] max-h-[100dvh] overflow-hidden"
+          ? "relative flex-1 w-full min-h-0 overflow-hidden"
           : "relative min-h-screen"
       } bg-[#050607] text-[#E2E8F0] selection:bg-brand-red selection:text-white flex flex-col`}
     >
