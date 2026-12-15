@@ -74,7 +74,25 @@ export default function Footer() {
               </div>
               <div className="min-w-0">
                 <p className="text-[11px] text-brand-red font-medium">Follow Us</p>
-                <p className="text-xs font-semibold text-white truncate">Instagram • LinkedIn • GitHub</p>
+                <div className="flex items-center gap-2 text-xs font-semibold text-white truncate">
+                  <a
+                    href="https://github.com/KRUMER2023"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-brand-red transition-colors"
+                  >
+                    GitHub
+                  </a>
+                  <span className="text-gray-500">•</span>
+                  <a
+                    href="https://www.linkedin.com/in/krunal-point/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-brand-red transition-colors"
+                  >
+                    LinkedIn
+                  </a>
+                </div>
               </div>
             </div>
 
