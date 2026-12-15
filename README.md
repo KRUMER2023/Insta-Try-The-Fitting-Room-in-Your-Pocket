@@ -27,7 +27,7 @@
   </p>
 
   <p align="center">
-    <img src="instatry/public/Landing_Page_Hero_Section_Flex_image.jpeg" alt="InstaTry Fashion Showcase" width="760" />
+    <img src="instatry/public/Snapshot-Homepage.png" alt="InstaTry Fashion Showcase" width="760" />
   </p>
 
   <p><sub><i>Fig 1.0: InstaTry dark-luxury visual showcase and AI styling workspace.</i></sub></p>
