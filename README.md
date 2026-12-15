@@ -143,7 +143,16 @@ InstaTry unifies visual garment compositing and stateful fashion consulting insi
 InstaTry is engineered as a **100% serverless, reactive client–server architecture** with zero traditional backend servers to manage. Static frontend assets are served from **Firebase Hosting**, identity is handled by **Clerk**, real-time state, file storage, and `"use node"` AI orchestration run on **Convex**, and multimodal intelligence is powered by **Google Gemini**.
 
 <div align="center">
-  <img src="./instatry/public/Architacture.png" alt="InstaTry System Architecture" width="780" />
+  
+```mermaid
+flowchart LR
+    U["User Browser<br/>Next.js 16 + React 19"] -->|Auth & JWT| C["Clerk Auth<br/>proxy.ts"]
+    U <-->|Reactive useQuery / Mutations / Actions| V["Convex Backend<br/>12-Table Indexed Schema"]
+    V <-->|Upload & Result Blobs| S["Convex File Storage<br/>_storage"]
+    V -->|GEMINI_CHAT_API_KEY| G1["Gemini 3.1 Flash-Lite<br/>Chat / Analyze / Recommend / Summarize"]
+    V -.->|GEMINI_IMAGE_API_KEY| G2["Gemini 2.5 Flash Image<br/>Virtual Try-On (Paused)"]
+```
+
   <p><sub><i>Fig 2.0: InstaTry end-to-end serverless system architecture.</i></sub></p>
 </div>
 
